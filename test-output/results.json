@@ -1,0 +1,880 @@
+{
+  "config": {
+    "configFile": "/Users/junwoobang/project/gsap-kit/playwright.config.ts",
+    "rootDir": "/Users/junwoobang/project/gsap-kit/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "test-results"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-output/results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/junwoobang/project/gsap-kit/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/junwoobang/project/gsap-kit/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/junwoobang/project/gsap-kit/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/junwoobang/project/gsap-kit/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/junwoobang/project/gsap-kit/test-output",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/junwoobang/project/gsap-kit/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 6,
+    "webServer": {
+      "command": "npm run build:cdn && npx http-server dist -p 8000",
+      "url": "http://localhost:8000",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "e2e/gsap-spec.spec.ts",
+      "file": "e2e/gsap-spec.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "GSAP Animation Assertions - JSON Spec Execution",
+          "file": "e2e/gsap-spec.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should load gsap.spec.json and execute all tests",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 36190,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\n    at /Users/junwoobang/project/gsap-kit/tests/e2e/gsap-spec.spec.ts:67:27",
+                        "location": {
+                          "file": "/Users/junwoobang/project/gsap-kit/tests/e2e/gsap-spec.spec.ts",
+                          "column": 27,
+                          "line": 67
+                        },
+                        "snippet": "  65 |\n  66 |     // Assert all tests passed\n> 67 |     expect(report.failed).toBe(0);\n     |                           ^\n  68 |     expect(report.passRate).toBe(100);\n  69 |   });\n  70 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/junwoobang/project/gsap-kit/tests/e2e/gsap-spec.spec.ts",
+                            "column": 27,
+                            "line": 67
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\n\n  65 |\n  66 |     // Assert all tests passed\n> 67 |     expect(report.failed).toBe(0);\n     |                           ^\n  68 |     expect(report.passRate).toBe(100);\n  69 |   });\n  70 |\n    at /Users/junwoobang/project/gsap-kit/tests/e2e/gsap-spec.spec.ts:67:27"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Reset\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Fade Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Slide Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Scale Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Rotation Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Progress Tracking Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Registered suite: Timeline Control Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running all test suites\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Fade Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Fade box starts with opacity 0\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 435) → (340, 435)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Fade box starts with opacity 0 (728ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Fade box animates to opacity 1\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 435) → (340, 435)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Fade box animates to opacity 1 (2623ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Fade animation is active during transition\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 435) → (340, 435)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousemove at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 435) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Fade animation is active during transition (820ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Slide Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Slide box starts at x: 0\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (337, 815) → (337, 815)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Slide box starts at x: 0 (626ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Slide box moves to x: 200\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (337, 815) → (337, 815)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Slide box moves to x: 200 (2636ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Slide animation is active\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (337, 815) → (337, 815)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (337, 815) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Slide animation is active (919ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Scale Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Scale box starts at scale: 1\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (330, 1195) → (330, 1195)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Scale box starts at scale: 1 (620ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Scale box scales to 1.5\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (330, 1195) → (330, 1195)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (330, 1195) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Scale box scales to 1.5 (2625ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Rotation Animation Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Rotation box starts at rotation: 0\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 1575) → (340, 1575)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Rotation box starts at rotation: 0 (722ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Rotation box rotates to 360 degrees\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 1575) → (340, 1575)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Rotation box rotates to 360 degrees (3628ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Rotation animation duration is 2 seconds\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (340, 1575) → (340, 1575)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (340, 1575) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Rotation animation duration is 2 seconds (722ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Progress Tracking Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Progress box starts at x: 0\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (352, 2335) → (352, 2335)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Progress box starts at x: 0 (622ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Progress animation reaches 50% progress\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (352, 2335) → (352, 2335)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Progress animation reaches 50% progress (2124ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Progress animation completes to 100%\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (352, 2335) → (352, 2335)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test FAILED: Progress animation completes to 100% (7822ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Progress animation final position x: 300\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (352, 2335) → (352, 2335)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (352, 2335) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Progress animation final position x: 300 (4623ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running suite: Timeline Control Tests\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Timeline box is not animating initially\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (314, 1955) → (314, 1955)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test FAILED: Timeline box is not animating initially (722ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Timeline animates when played\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (314, 1955) → (314, 1955)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (314, 1955) on btn\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test PASSED: Timeline animates when played (1119ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Running test: Timeline can be paused\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation started\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Path: (408, 1955) → (408, 1955)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mousedown at (408, 1955) on btn btn-secondary\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] mouseup at (408, 1955) on btn btn-secondary\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] click at (408, 1955) on btn btn-secondary\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [MouseSimulator] Simulation completed\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] Test FAILED: Timeline can be paused (1123ms)\n"
+                        },
+                        {
+                          "text": "[BROWSER] [GSAP Kit] [TestRunner] All tests completed\n"
+                        },
+                        {
+                          "text": "\n📊 GSAP Spec Test Report:\n"
+                        },
+                        {
+                          "text": "Total: 18\n"
+                        },
+                        {
+                          "text": "Passed: 15\n"
+                        },
+                        {
+                          "text": "Failed: 3\n"
+                        },
+                        {
+                          "text": "Pass Rate: 83.33%\n"
+                        },
+                        {
+                          "text": "Duration: 34824ms\n"
+                        },
+                        {
+                          "text": "\nFade Animation Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 3\n"
+                        },
+                        {
+                          "text": "  Passed: 3\n"
+                        },
+                        {
+                          "text": "  Failed: 0\n"
+                        },
+                        {
+                          "text": "  ✓ Fade box starts with opacity 0 (728ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Fade box animates to opacity 1 (2623ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Fade animation is active during transition (820ms)\n"
+                        },
+                        {
+                          "text": "\nSlide Animation Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 3\n"
+                        },
+                        {
+                          "text": "  Passed: 3\n"
+                        },
+                        {
+                          "text": "  Failed: 0\n"
+                        },
+                        {
+                          "text": "  ✓ Slide box starts at x: 0 (626ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Slide box moves to x: 200 (2636ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Slide animation is active (919ms)\n"
+                        },
+                        {
+                          "text": "\nScale Animation Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 2\n"
+                        },
+                        {
+                          "text": "  Passed: 2\n"
+                        },
+                        {
+                          "text": "  Failed: 0\n"
+                        },
+                        {
+                          "text": "  ✓ Scale box starts at scale: 1 (620ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Scale box scales to 1.5 (2625ms)\n"
+                        },
+                        {
+                          "text": "\nRotation Animation Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 3\n"
+                        },
+                        {
+                          "text": "  Passed: 3\n"
+                        },
+                        {
+                          "text": "  Failed: 0\n"
+                        },
+                        {
+                          "text": "  ✓ Rotation box starts at rotation: 0 (722ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Rotation box rotates to 360 degrees (3628ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Rotation animation duration is 2 seconds (722ms)\n"
+                        },
+                        {
+                          "text": "\nProgress Tracking Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 4\n"
+                        },
+                        {
+                          "text": "  Passed: 3\n"
+                        },
+                        {
+                          "text": "  Failed: 1\n"
+                        },
+                        {
+                          "text": "  ✓ Progress box starts at x: 0 (622ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Progress animation reaches 50% progress (2124ms)\n"
+                        },
+                        {
+                          "text": "  ✗ Progress animation completes to 100% (7822ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Progress animation final position x: 300 (4623ms)\n"
+                        },
+                        {
+                          "text": "\nTimeline Control Tests:\n"
+                        },
+                        {
+                          "text": "  Total: 3\n"
+                        },
+                        {
+                          "text": "  Passed: 1\n"
+                        },
+                        {
+                          "text": "  Failed: 2\n"
+                        },
+                        {
+                          "text": "  ✗ Timeline box is not animating initially (722ms)\n"
+                        },
+                        {
+                          "text": "  ✓ Timeline animates when played (1119ms)\n"
+                        },
+                        {
+                          "text": "  ✗ Timeline can be paused (1123ms)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-10-22T22:30:44.867Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/Users/junwoobang/project/gsap-kit/test-output/e2e-gsap-spec-GSAP-Animati-b8ad2--json-and-execute-all-tests-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/Users/junwoobang/project/gsap-kit/test-output/e2e-gsap-spec-GSAP-Animati-b8ad2--json-and-execute-all-tests-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/junwoobang/project/gsap-kit/test-output/e2e-gsap-spec-GSAP-Animati-b8ad2--json-and-execute-all-tests-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/junwoobang/project/gsap-kit/tests/e2e/gsap-spec.spec.ts",
+                        "column": 27,
+                        "line": 67
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "603247187d05469c597c-9689e886281ae9c7ae4b",
+              "file": "e2e/gsap-spec.spec.ts",
+              "line": 15,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-22T22:30:44.487Z",
+    "duration": 36888.791,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

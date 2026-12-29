@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - heading "🎬 GSAP Animation Test" [level=1] [ref=e4]
+    - paragraph [ref=e5]: GSAP 애니메이션 상태 검증 테스트 페이지
+  - generic [ref=e6]:
+    - heading "1. Fade Animation" [level=2] [ref=e7]
+    - paragraph [ref=e8]: opacity 변화 검증
+    - generic [ref=e9]:
+      - generic [ref=e10]: Fade Box
+      - button "Fade In/Out" [ref=e11] [cursor=pointer]
+  - generic [ref=e12]:
+    - heading "2. Slide Animation" [level=2] [ref=e13]
+    - paragraph [ref=e14]: transform X/Y 검증
+    - generic [ref=e15]:
+      - generic [ref=e16]: Slide Box
+      - button "Slide Right" [ref=e17] [cursor=pointer]
+      - button "Reset" [ref=e18] [cursor=pointer]
+  - generic [ref=e19]:
+    - heading "3. Scale Animation" [level=2] [ref=e20]
+    - paragraph [ref=e21]: scale 검증
+    - generic [ref=e22]:
+      - generic [ref=e23]: Scale Box
+      - button "Scale Up" [ref=e24] [cursor=pointer]
+      - button "Reset" [ref=e25] [cursor=pointer]
+  - generic [ref=e26]:
+    - heading "4. Rotation Animation" [level=2] [ref=e27]
+    - paragraph [ref=e28]: rotation 검증
+    - generic [ref=e29]:
+      - generic [ref=e30]: Rotation Box
+      - button "Rotate 360°" [ref=e31] [cursor=pointer]
+      - button "Reset" [ref=e32] [cursor=pointer]
+  - generic [ref=e33]:
+    - heading "5. Timeline Control" [level=2] [ref=e34]
+    - paragraph [ref=e35]: 타임라인 상태 검증
+    - generic [ref=e36]:
+      - generic [ref=e37]: Timeline Box
+      - generic [ref=e38]:
+        - button "Play" [ref=e39] [cursor=pointer]
+        - button "Pause" [ref=e40] [cursor=pointer]
+        - button "Restart" [ref=e41] [cursor=pointer]
+  - generic [ref=e42]:
+    - heading "6. Progress Tracking" [level=2] [ref=e43]
+    - paragraph [ref=e44]: 진행도 검증
+    - generic [ref=e45]:
+      - generic [ref=e46]: Progress Box
+      - button "Start Animation" [ref=e47] [cursor=pointer]
+      - generic [ref=e49]: "Progress: 0%"
+  - contentinfo [ref=e50]:
+    - paragraph [ref=e51]: Test Page for GSAP Assertions - JSON Spec Driven Testing
+```
